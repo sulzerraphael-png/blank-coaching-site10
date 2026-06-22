@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "installCommand": "echo No install needed",
+  "buildCommand": "echo Static site ready",
+  "outputDirectory": "."
+}

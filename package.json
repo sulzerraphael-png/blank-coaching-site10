@@ -1,0 +1,9 @@
+{
+  "name": "blank-coaching-static-premium-v7",
+  "version": "7.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Static site ready",
+    "vercel-build": "echo Static site ready"
+  }
+}
